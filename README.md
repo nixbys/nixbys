@@ -15,8 +15,14 @@ the program, audit what's out there, respond to incidents.
   workspace. The core is unchanged; the fork adds 22 security MCP servers for
   pentesting, OSINT and threat intelligence. Runs locally, Podman first.
 
+## Also built
+
+- [strand](https://github.com/nixbys/strand): a design pack for any brand or framework.
+  Plain HTML, CSS and JavaScript with no third-party requests, checked against WCAG 2.2 AA
+  on every change. [Live demo](https://nixbys.github.io/strand/).
+
 ## How it's tested
 
 CI on every change, container-based test suites, and rollback and dry-run designs that
-are themselves tested. Offensive-security tooling and client work are kept private;
-I'm happy to walk through them in an interview.
+are themselves tested. Some security tooling is kept private; I'm happy to walk
+through it in an interview.
